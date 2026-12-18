@@ -1,14 +1,7 @@
+// @anirudadhikesaven(code reviwer)
+// @ashwinganapathi(code author)
+
 public class Game {
-    // TODO: Declare private instance variables:        
-    // title (String), publisher (String), genre (String),
-    // releaseYear (int), globalSales (double), criticScore (double)
-
-    // TODO: Write a parameterized constructor initializing all 6 fields
-
-    // TODO: Write public getter methods for all 6 fields
-
-    // TODO: Write a clean toString() method formatted as:
-    // "Title (Year) | Publisher | Genre | Sales: $XX.XXM | Score: XX.X"
     private String title;
     private String publisher;
     private String genre;
@@ -49,8 +42,9 @@ public class Game {
         return criticScore;
     }
 
-    @Override
     public String toString() {
-        return title + " (" + releaseYear + ") | " + publisher + " | " + genre + " | Sales: $" + String.format("%.1f", globalSales) + "M | Score: " + String.format("%.1f", criticScore);
+        return title + " (" + releaseYear + ") | " + publisher + " | " + genre
+            + " | Sales: $" + String.format("%.2f", globalSales)
+            + "M | Score: " + String.format("%.1f", criticScore);
     }
 }
