@@ -13,20 +13,27 @@ public class GameAnalyzer {
     /**
      * Returns the Game with the SECOND highest global sales in the dataset.
      */
+    * @author Anirud Adhikesaven
+     * @reviewer Ashwin Ganapathi
+     */
     public Game getSecondHighestSales() {
-        Game highest = games[0];
-        Game secondHighest = games[0];
+        Game highest = null;
+        Game secondHighest = null;
 
-        for (int i = 1; i < games.length; i++) {
-            if (games[i].getGlobalSales() > highest.getGlobalSales()) {
-                secondHighest = highest;
-                highest = games[i];
-            } else if (games[i].getGlobalSales() > secondHighest.getGlobalSales()) {
-                secondHighest = games[i];
+        for (int i = 0; i < games.length; i++) {
+            Game g = games[i];
+            if (g != null) {
+                if (highest == null || g.getGlobalSales() > highest.getGlobalSales()) {
+                    secondHighest = highest;
+                    highest = g;
+                } else if (secondHighest == null || g.getGlobalSales() > secondHighest.getGlobalSales()) {
+                    secondHighest = g;
+                }
             }
         }
         return secondHighest;
     }
+
 
     /**
      * Counts how many games contain the given keyword in their genre (case-insensitive).
