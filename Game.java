@@ -1,5 +1,5 @@
 public class Game {
-    // TODO: Declare private instance variables:
+    // TODO: Declare private instance variables:        
     // title (String), publisher (String), genre (String),
     // releaseYear (int), globalSales (double), criticScore (double)
 
