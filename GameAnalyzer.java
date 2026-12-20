@@ -13,8 +13,8 @@ public class GameAnalyzer {
     /**
      * Returns the Game with the SECOND highest global sales in the dataset.
      */
-    * @author Anirud Adhikesaven
-     * @reviewer Ashwin Ganapathi
+    // author Anirud Adhikesaven
+    // reviewer Ashwin Ganapathi
      */
     public Game getSecondHighestSales() {
         Game highest = null;
