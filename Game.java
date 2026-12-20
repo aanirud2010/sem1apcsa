@@ -1,5 +1,5 @@
-// @anirudadhikesaven(code reviwer)
-// @ashwinganapathi(code author)
+@author anirudadhikesaven(code reviwer)
+@author ashwinganapathi(code author)
 
 public class Game {
     private String title;
