@@ -23,5 +23,12 @@ public class AnalyticsRunner {
 
         System.out.println("\n=== TEST 5: Most Consistent Publisher ===");
         System.out.println("Expected: Rockstar Games (97.0 avg) | Actual: " + analyzer.findMostConsistentPublisher());
+
+        System.out.println("\n=== TEST 6 (Team Choice): Best-Selling Genre (Total Sales) ===");
+        // Action-Adventure games: GTA V ($195.00M), BotW ($31.85M), RDR2 ($61.00M), GoW ($23.00M)
+        // -> total = $310.85M, which beats Sandbox (Minecraft, $300.00M)
+        String bestGenre = analyzer.findBestSellingGenre();
+        System.out.println("Expected: Action-Adventure ($310.85M) | Actual: " + bestGenre
+            + " ($" + String.format("%.2f", analyzer.getTotalSalesForGenre(bestGenre)) + "M)");
     }
 }
