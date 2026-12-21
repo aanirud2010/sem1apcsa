@@ -148,9 +148,6 @@ public class GameAnalyzer {
         return totalScore / count;
     }
 
-    // =========================================================================
-    // STUDENT ANALYTICAL METHODS (written from scratch)
-    // =========================================================================
 
     /**
      * Returns an array of only the games that meet BOTH goals:
