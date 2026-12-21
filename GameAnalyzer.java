@@ -109,7 +109,7 @@ public class GameAnalyzer {
      *
      * @author Ashwin Ganapathi
      * @reviewer Anirud Adhikesaven
-     */ n
+     */ 
     /*
      * BUG FIX #3 (this one had 3 problems)
      * Symptom: The 2010s average was wrong because it included 2020 games
